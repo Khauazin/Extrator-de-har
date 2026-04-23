@@ -1,0 +1,13 @@
+TOTAL DE ENDPOINTS ENCONTRADOS NO HAR: 10
+==================================================
+
+cadastrarReserva 
+cancelarReserva 
+deliveryFinalizar 
+entrarNaFila 
+filaDeEspera 
+informacoesUnidadeDL 
+listarReserva 
+sairDaFila 
+taxaDeEntrega 
+unidadesCardapio 

@@ -1,0 +1,385 @@
+{
+    "informacoesUnidadeDL": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "id_unidade": "2373",
+            "vucaName": "demonstracaovuca",
+            "lat": "",
+            "lng": "",
+            "act": "informacoesUnidadeDL",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3Njk2NzA4NCwiZXhwIjoxNzc5NTU5MDg0fQ.sxHqbC3AXk8xSNobZlbu421hvYEA5UqYVBAlXXAXGi8"
+        }
+    },
+    "unidadesCardapio": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "unidadesCardapio",
+            "cardapioTipo": "delivery",
+            "id_unidade": 2397,
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "taxaDeEntrega": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "taxaDeEntrega",
+            "id_unidade": 2397,
+            "lat": -16.691554242036972,
+            "lng": -49.27193363411843,
+            "valorPedido": 34,
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "deliveryFinalizar": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "deliveryFinalizar",
+            "vucaName": "vucatest",
+            "id_unidade": 2397,
+            "tipo": "TAKEOUT",
+            "deliveryEntrega": {
+                "tipo": "km",
+                "id": 3
+            },
+            "cliente": {
+                "id": null,
+                "convidado": null
+            },
+            "endereco": null,
+            "carrinho": [
+                {
+                    "id_item_cardapio": 1,
+                    "id_produto": 1,
+                    "obs": "",
+                    "ponto": "AP",
+                    "produto": "HAMBURGER S/OPCIONAL",
+                    "quantidade": 1,
+                    "valor": 12,
+                    "foto": "https://cdn.vucasolution.com.br/upload/w_800/https://gryyplgyeyqb.compat.objectstorage.sa-saopaulo-1.oraclecloud.com/vuca-cdn/vucatest/arqs/produtos/wucfjk7xbll6ua596lme.jpg",
+                    "valorCalc": 12,
+                    "adicionais": [],
+                    "composicoes": [],
+                    "un": "und"
+                },
+                {
+                    "id_item_cardapio": 3,
+                    "id_produto": 11,
+                    "obs": "",
+                    "ponto": "",
+                    "produto": "SORVETE S/OPCIONAL",
+                    "quantidade": 1,
+                    "valor": 8,
+                    "foto": "https://cdn.vucasolution.com.br/upload/w_800/https://gryyplgyeyqb.compat.objectstorage.sa-saopaulo-1.oraclecloud.com/vuca-cdn/vucatest/arqs/produtos/psnfmrg6uqbvokegd7h2.jpg",
+                    "valorCalc": 11,
+                    "adicionais": [
+                        {
+                            "adicional": "ALFACE-OPCIONAL",
+                            "tipo": "produto",
+                            "valor": 3,
+                            "id_adicional": 129,
+                            "id_grupo": 19,
+                            "qtd": 1,
+                            "valorCalc": 3,
+                            "titulo": "ALFACE-OPCIONAL",
+                            "valor_original": 3
+                        }
+                    ],
+                    "composicoes": [],
+                    "un": "und"
+                },
+                {
+                    "id_item_cardapio": 3,
+                    "id_produto": 11,
+                    "obs": "",
+                    "ponto": "",
+                    "produto": "SORVETE S/OPCIONAL",
+                    "quantidade": 1,
+                    "valor": 8,
+                    "foto": "https://cdn.vucasolution.com.br/upload/w_800/https://gryyplgyeyqb.compat.objectstorage.sa-saopaulo-1.oraclecloud.com/vuca-cdn/vucatest/arqs/produtos/psnfmrg6uqbvokegd7h2.jpg",
+                    "valorCalc": 11,
+                    "adicionais": [
+                        {
+                            "adicional": "ALFACE-OPCIONAL",
+                            "tipo": "produto",
+                            "valor": 3,
+                            "id_adicional": 129,
+                            "id_grupo": 19,
+                            "qtd": 1,
+                            "valorCalc": 3,
+                            "titulo": "ALFACE-OPCIONAL",
+                            "valor_original": 3
+                        }
+                    ],
+                    "composicoes": [],
+                    "un": "und"
+                }
+            ],
+            "pagamento": {
+                "id_formadepagamento": 1,
+                "pagamentoTroco": 0,
+                "id_cartao": 0,
+                "pixOnline": 0
+            },
+            "voucher": {
+                "id_voucher": null,
+                "voucherCodigo": null
+            },
+            "notaFiscalCPF": "",
+            "obs": "",
+            "tokenUserConvidado": null,
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "entrarNaFila": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "entrarNaFila",
+            "pessoas": 2,
+            "id_cliente": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c",
+            "id_unidade": 2397,
+            "prioritario": 0,
+            "obs": "",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "filaDeEspera": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "filaDeEspera",
+            "id_unidade": 2397,
+            "id_cliente": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "sairDaFila": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "sairDaFila",
+            "id_cliente": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c",
+            "id_unidade": 2397,
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "listarReserva": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "listarReserva",
+            "celular": "62995732333",
+            "id_unidade": 2397,
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "cadastrarReserva": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "cadastrarReserva",
+            "celular": "62995732333",
+            "cpf": "09559425196",
+            "nome": "Khauã Felipe",
+            "email": "khauafelipe41@gmail.com",
+            "obs": "",
+            "pessoas": "2",
+            "prioridade": 1,
+            "data": "28/04/2026 13:41",
+            "id_cliente": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c",
+            "id_unidade": "2397",
+            "id_area": "2",
+            "reserva_tempo": "30",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "cancelarReserva": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "cancelarReserva",
+            "id_reserva": "4",
+            "id_unidade": "2397",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "locais": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "locais",
+            "id_unidade": 2397,
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "dadosCliente": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "dadosCliente",
+            "id_cliente": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "cadastroAlterarDados": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "cadastroAlterarDados",
+            "celular": "62995732333",
+            "nome": "Khauã Felipe",
+            "email": "khauafelipe41@gmail.com",
+            "data_nascimento": "2005-12-06",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "enderecos": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "enderecos",
+            "id_cliente": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3Njk2NzA4NCwiZXhwIjoxNzc5NTU5MDg0fQ.sxHqbC3AXk8xSNobZlbu421hvYEA5UqYVBAlXXAXGi8",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3Njk2NzA4NCwiZXhwIjoxNzc5NTU5MDg0fQ.sxHqbC3AXk8xSNobZlbu421hvYEA5UqYVBAlXXAXGi8"
+        }
+    },
+    "enderecoGoogle": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "enderecoGoogle",
+            "tipo": "placeId",
+            "busca": "EjZBdmVuaWRhIFBhdWxpc3RhIC0gQmVsYSBWaXN0YSwgU8OjbyBQYXVsbyAtIFNQLCBCcmFzaWwiLiosChQKEgkVowrayFnOlBFqd8nyMZSf1RIUChIJYT1GVrdZzpQRZAn09-bR8wk",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "enderecoPersistir": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "enderecoPersistir",
+            "id_endereco": null,
+            "id_cliente": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c",
+            "cidade": "São Paulo",
+            "estado": "São Paulo",
+            "descricao": "Avenida Paulista, 100, Bela Vista, São Paulo",
+            "complemento": "Centro",
+            "categoria": "",
+            "titulo": "",
+            "lat": "-23.5660919",
+            "lng": "-46.6508025",
+            "bairro": "Bela Vista",
+            "logradouro": "Avenida Paulista",
+            "lt": "",
+            "qd": "",
+            "referencia": "",
+            "place_id": "EjZBdmVuaWRhIFBhdWxpc3RhIC0gQmVsYSBWaXN0YSwgU8OjbyBQYXVsbyAtIFNQLCBCcmFzaWwiLiosChQKEgkVowrayFnOlBFqd8nyMZSf1RIUChIJYT1GVrdZzpQRZAn09-bR8wk",
+            "numero": "100",
+            "quadra": "",
+            "lote": "",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "atualizarSenha": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "atualizarSenha",
+            "senha": "Scoolb2143",
+            "novaSenha": "Scoolb2143,",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "clientesAutenticacao": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "clientesAutenticacao",
+            "celular": "62995732333",
+            "envioTipo": "sms",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "clientesAutenticacaoValidar": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "clientesAutenticacaoValidar",
+            "celular": "62995732333",
+            "codigo": "503987",
+            "envioTipo": "sms",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "clientesAutenticacaoSenha": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "clientesAutenticacaoSenha",
+            "celular": "62995732333",
+            "id_validacao": "161959",
+            "senha": "Scoolb2143,",
+            "id_cliente": "43089400",
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3NTgzMzY0NiwiZXhwIjoxNzc4NDI1NjQ2fQ.OGAB8E-xFs7q10vlMO3DlzMye3D1DJjZAs391Gedq6c"
+        }
+    },
+    "unidades": {
+        "url": "https://vucafood-dev.vucasolution.com.br/ws/vfapi.php",
+        "method": "POST",
+        "body_json": {
+            "act": "unidades",
+            "busca": "p",
+            "id_categoria": "",
+            "lat": "-16.691554242036972",
+            "lng": "-49.27193363411843",
+            "buscaFiltros": "",
+            "pagina": 1,
+            "token": "04964c19333746ad587b982d086110b0575ad8b1",
+            "mobile": true,
+            "tokenUser": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1dWlkX2NsaWVudGUiOiI1NkY1NUQ1QUMyQjhFODZENkM4RUZEMzQzOEUxQkIwMSIsImlhdCI6MTc3Njk2NzA4NCwiZXhwIjoxNzc5NTU5MDg0fQ.sxHqbC3AXk8xSNobZlbu421hvYEA5UqYVBAlXXAXGi8"
+        }
+    }
+}
